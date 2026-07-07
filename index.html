@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Savaan Campus Crew | Premium Student Leadership</title>
+    <title>Savaan Campus Crew | Join the Elite Student Network</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,7 +13,7 @@
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
         .hero-bg {
-            background: radial-gradient(circle at 50% -20%, rgba(79, 70, 229, 0.15) 0%, rgba(6, 182, 212, 0.05) 50%, rgba(3, 7, 18, 0) 100%), #030712;
+            background: radial-gradient(circle at 50% -20%, rgba(79, 70, 229, 0.18) 0%, rgba(6, 182, 212, 0.05) 60%, rgba(3, 7, 18, 0) 100%), #030712;
         }
         .glass {
             backdrop-filter: blur(16px) saturate(120%);
@@ -23,23 +23,28 @@
         }
         .glass-card {
             backdrop-filter: blur(12px);
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
             border: 1px solid rgba(255, 255, 255, 0.06);
             transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         }
         .glass-card:hover {
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.02) 100%);
             border-color: rgba(6, 182, 212, 0.3);
             transform: translateY(-4px);
-            box-shadow: 0 12px 40px -12px rgba(6, 182, 212, 0.15);
+            box-shadow: 0 12px 40px -12px rgba(6, 182, 212, 0.2);
         }
         .premium-btn {
-            position: relative;
-            transition: all 0.3s ease;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
         .premium-btn:hover {
             box-shadow: 0 0 25px rgba(6, 182, 212, 0.4);
-            transform: translateY(-1px);
+            transform: translateY(-2px);
+        }
+        .whatsapp-btn {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .whatsapp-btn:hover {
+            box-shadow: 0 0 25px rgba(34, 197, 94, 0.4);
+            transform: translateY(-2px);
         }
         details summary::-webkit-details-marker {
             display: none;
@@ -49,170 +54,182 @@
 <body class="bg-[#030712] text-slate-100 tracking-tight antialiased">
 
     <nav class="fixed w-full z-50 glass border-b border-white/5 top-0 left-0">
-        <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-4 md:px-6 py-4">
             <div class="flex items-center space-x-2">
                 <span class="text-xl font-extrabold tracking-wider bg-gradient-to-r from-white via-slate-200 to-cyan-400 bg-clip-text text-transparent">SAVAAN</span>
-                <span class="text-xs font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 px-2 py-0.5 rounded-full tracking-wide">CREW</span>
+                <span class="text-[10px] font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 px-2 py-0.5 rounded-full tracking-wide">CREW</span>
             </div>
-            <div class="space-x-8 hidden md:flex items-center text-sm font-medium text-slate-300">
-                <a href="#perks" class="hover:text-cyan-400 transition-colors">Perks</a>
-                <a href="#journey" class="hover:text-cyan-400 transition-colors">Journey</a>
-                <a href="#faq" class="hover:text-cyan-400 transition-colors">FAQ</a>
-                <a href="#apply" class="premium-btn bg-gradient-to-r from-cyan-400 to-emerald-400 text-slate-950 px-5 py-2 rounded-full font-bold text-xs tracking-wider uppercase">Apply Now</a>
+            <div class="space-x-4 md:space-x-8 flex items-center text-xs md:text-sm font-medium text-slate-300">
+                <a href="#perks" class="hover:text-cyan-400 transition-colors hidden sm:inline-block">Perks</a>
+                <a href="#journey" class="hover:text-cyan-400 transition-colors hidden sm:inline-block">Journey</a>
+                <a href="https://chat.whatsapp.com/JTdKyR57QG81HhynqEoT9V" target="_blank" class="whatsapp-btn bg-emerald-500 text-slate-950 px-4 py-2 rounded-full font-bold text-xs tracking-wider uppercase flex items-center gap-1.5">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm6.59-4.846c1.6.95 3.488 1.451 5.42 1.452 5.441 0 9.867-4.425 9.87-9.867.002-2.637-1.019-5.115-2.876-6.974C17.205 1.805 14.73 .785 12.1 .785c-5.444 0-9.87 4.425-9.873 9.87-.001 1.933.504 3.816 1.465 5.418L2.73 21.23l5.083-1.332z"/></svg>
+                    Join Hub
+                </a>
             </div>
         </div>
     </nav>
 
     <section class="hero-bg min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center w-full">
-            <div class="space-y-6">
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass border border-white/10 text-xs font-semibold tracking-wide text-cyan-300">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center w-full">
+            
+            <div class="space-y-6 text-center lg:text-left order-2 lg:order-1">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass border border-white/10 text-xs font-semibold tracking-wide text-cyan-300 mx-auto lg:mx-0">
                     <span class="flex h-2 w-2 rounded-full bg-cyan-400 animate-pulse"></span>
-                    🚀 India's Premier Student Leadership Initiative
+                    🔥 Live Active Ambassador Community Hub
                 </div>
-                <h1 class="text-5xl md:text-6xl font-black tracking-tight text-white leading-[1.1]">
-                    Become the Face of 
-                    <span class="bg-gradient-to-r from-cyan-400 via-teal-300 to-indigo-400 bg-clip-text text-transparent block mt-2">Savaan Campus</span> 
-                    on Your Campus
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight text-white leading-[1.1]">
+                    Lead Your Network. 
+                    <span class="bg-gradient-to-r from-cyan-400 via-teal-300 to-indigo-400 bg-clip-text text-transparent block mt-2">Unlock Premium Perks.</span> 
                 </h1>
-                <p class="text-lg text-slate-400 leading-relaxed max-w-xl">
-                    Lead impactful campaigns, accelerate your design portfolio, unlock exclusive tech & lifestyle rewards, and secure direct mentorship from industry veterans.
+                <p class="text-base md:text-lg text-slate-400 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                    Join an elite tier of college ambassadors across India. Build your leadership profile, access exclusive merch, and enter a high-performance network.
                 </p>
-                <div class="pt-4 flex flex-wrap gap-4">
-                    <a href="#apply" class="premium-btn bg-gradient-to-r from-cyan-400 to-teal-400 text-slate-950 px-8 py-4 rounded-xl font-bold tracking-wide shadow-lg shadow-cyan-500/10">
-                        Launch Your Application
+                
+                <div class="pt-4 flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                    <a href="https://chat.whatsapp.com/JTdKyR57QG81HhynqEoT9V" target="_blank" class="whatsapp-btn bg-gradient-to-r from-emerald-500 to-teal-500 text-slate-950 px-8 py-4 rounded-xl font-extrabold tracking-wide shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-3">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm6.59-4.846c1.6.95 3.488 1.451 5.42 1.452 5.441 0 9.867-4.425 9.87-9.867.002-2.637-1.019-5.115-2.876-6.974C17.205 1.805 14.73 .785 12.1 .785c-5.444 0-9.87 4.425-9.873 9.87-.001 1.933.504 3.816 1.465 5.418L2.73 21.23l5.083-1.332z"/></svg>
+                        Join Active WhatsApp Group
                     </a>
-                    <a href="#perks" class="border border-white/10 hover:border-white/20 hover:bg-white/5 px-8 py-4 rounded-xl font-semibold transition-all">
-                        Explore Benefits
+                    <a href="#perks" class="border border-white/10 hover:border-white/20 hover:bg-white/5 px-8 py-4 rounded-xl font-bold transition-all text-center">
+                        See All Perks
                     </a>
                 </div>
             </div>
             
-            <div class="glass-card rounded-3xl p-8 relative group">
-                <div class="absolute -top-12 -right-12 w-48 h-48 bg-indigo-500/10 rounded-full blur-3xl group-hover:bg-cyan-500/10 transition-colors duration-500"></div>
-                <h3 class="text-xl font-bold mb-6 tracking-wide text-white border-b border-white/5 pb-4">The Leadership Advantage</h3>
-                <ul class="space-y-4">
-                    <li class="flex items-center gap-3 text-slate-300">
-                        <span class="flex-shrink-0 w-5 h-5 rounded-full bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xs">✓</span>
-                        <span>Guaranteed Core Internship Opportunities</span>
-                    </li>
-                    <li class="flex items-center gap-3 text-slate-300">
-                        <span class="flex-shrink-0 w-5 h-5 rounded-full bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xs">✓</span>
-                        <span>Milestone & Performance Driven Stipends</span>
-                    </li>
-                    <li class="flex items-center gap-3 text-slate-300">
-                        <span class="flex-shrink-0 w-5 h-5 rounded-full bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xs">✓</span>
-                        <span>Premium Executive Merchandise Kits</span>
-                    </li>
-                    <li class="flex items-center gap-3 text-slate-300">
-                        <span class="flex-shrink-0 w-5 h-5 rounded-full bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xs">✓</span>
-                        <span>Verifiable Corporate Recommendation Profile</span>
-                    </li>
-                    <li class="flex items-center gap-3 text-slate-300">
-                        <span class="flex-shrink-0 w-5 h-5 rounded-full bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xs">✓</span>
-                        <span>Direct Strategic Syncs with Founders</span>
-                    </li>
-                </ul>
+            <div class="order-1 lg:order-2 w-full max-w-md mx-auto lg:max-w-none">
+                <div class="glass-card rounded-3xl p-6 md:p-8 relative group">
+                    <div class="absolute -top-12 -right-12 w-48 h-48 bg-cyan-500/10 rounded-full blur-3xl"></div>
+                    
+                    <div class="flex items-center justify-between mb-6 border-b border-white/5 pb-4">
+                        <h3 class="text-xl font-bold tracking-wide text-white">Immediate Ambassador Perks</h3>
+                        <span class="text-xs text-cyan-400 font-mono bg-cyan-500/10 px-2 py-1 rounded">Live Track</span>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-3 rounded-xl hover:bg-white/5 transition-colors">
+                            <div class="text-2xl p-2 bg-cyan-500/10 rounded-lg">🎁</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Welcome Kits & Swag</h4>
+                                <p class="text-xs text-slate-400">Exclusive branded tech organizers, t-shirts, and elite badges.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-3 rounded-xl hover:bg-white/5 transition-colors">
+                            <div class="text-2xl p-2 bg-emerald-500/10 rounded-lg">💰</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Performance Cash Stipends</h4>
+                                <p class="text-xs text-slate-400">Earn scalable rewards and milestone cash bonuses every month.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-3 rounded-xl hover:bg-white/5 transition-colors">
+                            <div class="text-2xl p-2 bg-indigo-500/10 rounded-lg">🚀</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">Founder Networking</h4>
+                                <p class="text-xs text-slate-400">Direct closed-door strategy interactions with the core founding team.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-3 rounded-xl hover:bg-white/5 transition-colors">
+                            <div class="text-2xl p-2 bg-purple-500/10 rounded-lg">📄</div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm">LinkedIn Recommendation</h4>
+                                <p class="text-xs text-slate-400">Corporate verification and performance-backed experience validation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="perks" class="max-w-7xl mx-auto py-28 px-6">
+    <section id="perks" class="max-w-7xl mx-auto py-24 px-4 md:px-6">
         <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Ecosystem Perks</span>
-            <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Privileges Engineered For Growth</h2>
+            <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Rewards Architecture</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Privileges Built For Leaders</h2>
         </div>
-        <div class="grid md:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
             <div class="glass-card p-8 rounded-2xl">
                 <div class="w-12 h-12 rounded-xl bg-cyan-500/10 flex items-center justify-center text-2xl mb-6">💰</div>
                 <h3 class="font-bold text-xl text-white">Financial Incentives</h3>
-                <p class="mt-3 text-slate-400 leading-relaxed text-sm">Tiered referral structures, consistent milestone bonuses, and premium scale rewards for elite campus execution.</p>
+                <p class="mt-3 text-slate-400 leading-relaxed text-sm">Tiered commission structures, instant performance payouts, and luxury cash prizes for top tier ambassadors.</p>
             </div>
             <div class="glass-card p-8 rounded-2xl">
                 <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center text-2xl mb-6">🎓</div>
-                <h3 class="font-bold text-xl text-white">Accelerated Career Paths</h3>
-                <p class="mt-3 text-slate-400 leading-relaxed text-sm">Valid Corporate Certificates, fast-tracked full-time management tracks, and dedicated letters of evaluation.</p>
+                <h3 class="font-bold text-xl text-white">Accelerated Career Growth</h3>
+                <p class="mt-3 text-slate-400 leading-relaxed text-sm">Valid Corporate Certificates, fast-tracked full-time management tracks, and formal letters of evaluation.</p>
             </div>
             <div class="glass-card p-8 rounded-2xl">
                 <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center text-2xl mb-6">🎁</div>
-                <h3 class="font-bold text-xl text-white">Savaan Insiders Access</h3>
-                <p class="mt-3 text-slate-400 leading-relaxed text-sm">Beta access to early product features, limited-edition hardware drops, and private localized networking mixers.</p>
+                <h3 class="font-bold text-xl text-white">Savaan Premium Access</h3>
+                <p class="mt-3 text-slate-400 leading-relaxed text-sm">Beta tester privileges for unreleased products, limited edition tech armor drops, and local squad mixers.</p>
             </div>
         </div>
     </section>
 
-    <section id="journey" class="bg-[#060b18] border-y border-white/5 py-28 px-6">
+    <section id="journey" class="bg-[#060b18] border-y border-white/5 py-24 px-4 md:px-6">
         <div class="max-w-7xl mx-auto">
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">The Blueprint</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Your Career Timeline</h2>
+                <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Onboarding Blueprint</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Your Path to Alpha Status</h2>
             </div>
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card p-6 rounded-xl border-l-2 border-l-emerald-500">
+                    <span class="text-xs font-bold text-emerald-400 tracking-wider uppercase block mb-2">Step 01</span>
+                    <h4 class="text-lg font-bold text-white mb-1">Enter Group</h4>
+                    <p class="text-xs text-slate-400">Join the active WhatsApp hub to coordinate live with team leads.</p>
+                </div>
                 <div class="glass-card p-6 rounded-xl border-l-2 border-l-cyan-500">
-                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase block mb-2">Phase 01</span>
-                    <h4 class="text-lg font-bold text-white mb-1">Submit Application</h4>
-                    <p class="text-xs text-slate-400">Share your creative portfolio and alignment vision.</p>
+                    <span class="text-xs font-bold text-cyan-400 tracking-wider uppercase block mb-2">Step 02</span>
+                    <h4 class="text-lg font-bold text-white mb-1">Get Screened</h4>
+                    <p class="text-xs text-slate-400">Complete a rapid alignment check inside the inner community loop.</p>
                 </div>
                 <div class="glass-card p-6 rounded-xl border-l-2 border-l-indigo-500">
-                    <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase block mb-2">Phase 02</span>
-                    <h4 class="text-lg font-bold text-white mb-1">Elite Selection</h4>
-                    <p class="text-xs text-slate-400">Complete a brief orientation and strategy intake.</p>
+                    <span class="text-xs font-bold text-indigo-400 tracking-wider uppercase block mb-2">Step 03</span>
+                    <h4 class="text-lg font-bold text-white mb-1">Deploy Missions</h4>
+                    <p class="text-xs text-slate-400">Run modern marketing initiatives and establish campus growth.</p>
                 </div>
-                <div class="glass-card p-6 rounded-xl border-l-2 border-l-teal-500">
-                    <span class="text-xs font-bold text-teal-400 tracking-wider uppercase block mb-2">Phase 03</span>
-                    <h4 class="text-lg font-bold text-white mb-1">Deploy Campaigns</h4>
-                    <p class="text-xs text-slate-400">Execute modern initiatives across your network.</p>
-                </div>
-                <div class="glass-card p-6 rounded-xl border-l-2 border-l-emerald-500">
-                    <span class="text-xs font-bold text-emerald-400 tracking-wider uppercase block mb-2">Phase 04</span>
-                    <h4 class="text-lg font-bold text-white mb-1">Scale & Earn</h4>
-                    <p class="text-xs text-slate-400">Unlock your financial bonuses and program tenure.</p>
+                <div class="glass-card p-6 rounded-xl border-l-2 border-l-purple-500">
+                    <span class="text-xs font-bold text-purple-400 tracking-wider uppercase block mb-2">Step 04</span>
+                    <h4 class="text-lg font-bold text-white mb-1">Collect Rewards</h4>
+                    <p class="text-xs text-slate-400">Redeem cash payouts, verify credentials, and claim your tier items.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="faq" class="max-w-4xl mx-auto py-28 px-6">
+    <section id="faq" class="max-w-4xl mx-auto py-24 px-4 md:px-6">
         <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Information Center</span>
-            <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Frequently Asked Questions</h2>
+            <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase">FAQ Center</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Frequently Answered Queries</h2>
         </div>
         <div class="space-y-4">
             <details class="glass-card p-6 rounded-xl group" role="group">
                 <summary class="font-bold text-base md:text-lg text-white flex justify-between items-center cursor-pointer select-none list-none">
-                    <span>Who is eligible to apply?</span>
+                    <span>How do I become an active ambassador?</span>
                     <span class="text-cyan-400 transform group-open:rotate-180 transition-transform duration-300">↓</span>
                 </summary>
-                <p class="mt-4 text-slate-400 text-sm leading-relaxed border-t border-white/5 pt-4">Any undergraduate or postgraduate student currently enrolled in an accredited institution who displays genuine interest or experience in contemporary branding, digital ecosystems, or content creation workflows.</p>
+                <p class="mt-4 text-slate-400 text-sm leading-relaxed border-t border-white/5 pt-4">The absolute first step is joining our official WhatsApp hub link. From there, tasks, validation briefings, and coordinator touchpoints are initialized in real-time.</p>
             </details>
             <details class="glass-card p-6 rounded-xl group" role="group">
                 <summary class="font-bold text-base md:text-lg text-white flex justify-between items-center cursor-pointer select-none list-none">
-                    <span>Is this a paid commitment?</span>
+                    <span>What is the commission payout cycle?</span>
                     <span class="text-cyan-400 transform group-open:rotate-180 transition-transform duration-300">↓</span>
                 </summary>
-                <p class="mt-4 text-slate-400 text-sm leading-relaxed border-t border-white/5 pt-4">Yes. Compensation operates on a highly rewarding performance blueprint consisting of direct stipends, fixed referral allocations, metrics bonuses, and continuous high-value company perks.</p>
-            </details>
-            <details class="glass-card p-6 rounded-xl group" role="group">
-                <summary class="font-bold text-base md:text-lg text-white flex justify-between items-center cursor-pointer select-none list-none">
-                    <span>Are credentials and certification verifiable?</span>
-                    <span class="text-cyan-400 transform group-open:rotate-180 transition-transform duration-300">↓</span>
-                </summary>
-                <p class="mt-4 text-slate-400 text-sm leading-relaxed border-t border-white/5 pt-4">Absolutely. Every ambassador who navigates their milestone requirements successfully receives a corporate-stamped Leadership Certification verifiable directly over LinkedIn and future background verifications.</p>
+                <p class="mt-4 text-slate-400 text-sm leading-relaxed border-t border-white/5 pt-4">Performance milestones and tiered perks are verified and credited directly on a monthly timeline based on verified campaign impact points.</p>
             </details>
         </div>
     </section>
 
-    <footer id="apply" class="relative py-20 text-center border-t border-white/5 bg-gradient-to-b from-transparent to-[#050b14] overflow-hidden">
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_120%,rgba(6,182,212,0.1),transparent_50%)]"></div>
-        <div class="relative max-w-4xl mx-auto px-6 space-y-6">
-            <h3 class="text-4xl md:text-5xl font-black tracking-tight text-white">Ready to Shape Your Campus Legacy?</h3>
-            <p class="text-slate-400 max-w-xl mx-auto text-base">Join the Savaan Campus Crew cohort and play a pivotal role inside the future of integrated digital commerce.</p>
+    <footer class="relative py-20 text-center border-t border-white/5 bg-gradient-to-b from-transparent to-[#050b14] overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_120%,rgba(34,197,94,0.08),transparent_50%)]"></div>
+        <div class="relative max-w-4xl mx-auto px-4 md:px-6 space-y-6">
+            <h3 class="text-3xl md:text-5xl font-black tracking-tight text-white">Ready to Claim Your Campus Squad?</h3>
+            <p class="text-slate-400 max-w-xl mx-auto text-sm md:text-base">Tap into the live group instantly to bypass standard corporate queue delays and connect directly with the team.</p>
             <div class="pt-4">
-                <a href="#" class="premium-btn inline-block bg-gradient-to-r from-cyan-400 to-indigo-500 text-slate-950 px-10 py-4 rounded-xl font-extrabold tracking-wide text-sm uppercase">
-                    Submit Enrollment Strategy
+                <a href="https://chat.whatsapp.com/JTdKyR57QG81HhynqEoT9V" target="_blank" class="whatsapp-btn inline-block bg-gradient-to-r from-emerald-400 to-teal-500 text-slate-950 px-10 py-4 rounded-xl font-extrabold tracking-wide text-xs md:text-sm uppercase shadow-lg">
+                    Enter the WhatsApp Hub Channel
                 </a>
             </div>
-            <p class="pt-12 text-xs text-slate-600 tracking-wider uppercase">© 2026 Savaan Campus Crew • All Rights Reserved</p>
+            <p class="pt-12 text-[10px] text-slate-600 tracking-wider uppercase">© 2026 Savaan Campus Crew • Built for the next generation</p>
         </div>
     </footer>
 
